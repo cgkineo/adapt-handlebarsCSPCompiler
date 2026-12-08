@@ -13,7 +13,7 @@
     "adapt-extension"
   ],
   "license": "GPL-3.0",
-  "targetAttribute": "_assessment",
+  "targetAttribute": "_handlebarsCSPCompiler",
   "private": true,
   "devDependencies": {
     "@semantic-release/git": "^10.0.1",
